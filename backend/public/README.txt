@@ -1,0 +1,1 @@
+Copia TODO lo de esta carpeta dentro de backend/public. Reinicia con npm run dev y abre http://localhost:3000

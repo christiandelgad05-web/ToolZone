@@ -1,0 +1,68 @@
+1. nmp init -y
+2. npm install express mysql2 dotenv cors nodemon
+3. node server
+npm run dev
+
+
+
+
+metodo
+4 peticiones base:
+--GET
+--POST
+--PUT
+-DELETE
+
+HEADERS
+url: direccion del recurso
+HEADERS: Metadatos de la peticion(informacion extra)
+content-type: json, txt
+
+GET || POST
+
+peticion
+|-server
+    |-routers
+        |-controller
+            |-model
+
+API REST:
+Es un intermedario que permite que 2 programas se comuniquen entre si atraves de internet
+
+CRUD
+CREATE(POST) READ(GET) UPDATE(PUT) DELETE
+
+JSON(javascript object notation): es texto organizado de forma que se pueda entender por el humano y la computadora
+{
+    "id": 1,
+    "nombre":"juan",
+    "email":"juan@correo.com"
+}
+
+reglas:
+las claves siempre van entre "comillas", 
+los numeros no llevan comillas,
+los booleanos son true o false
+una lista de objetas va entre corchetes []
+
+CORS crooss-origin Resourse Sharing:
+Es una medida de seguridad del navegador que bloquea las peticiones
+que vienen de un dominio diferente al del navegador
+
+Arrow function(funciones flecha) =>{}
+
+function saludar(nombre){
+    return 'Hola' + nombre
+}
+
+const saludar = function(nombre)
+{
+    return 'hola' + nombre;
+}
+
+const saludar = (nombre) => {
+    return 'hola' + nombre;
+}
+como se llama, que recibe, que hace
+
+
